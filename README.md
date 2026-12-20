@@ -22,7 +22,7 @@ standard library only.
 ```python
 from norfix import NorfixClient, NorfixError
 
-client = NorfixClient("https://your-domain", "MyApp", "OWNER_ID", "SECRET", "1.0")
+client = NorfixClient("https://ahanov.net", "MyApp", "OWNER_ID", "SECRET", "1.0")
 client.handshake()
 client.license_login("NRFX-XXXX-XXXX-XXXX")
 client.session_check()   # renew as often as heartbeat_seconds says

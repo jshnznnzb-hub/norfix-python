@@ -6,7 +6,7 @@ from tkinter import messagebox, scrolledtext
 from norfix import NorfixClient, NorfixError
 
 # --- fill these in from your NORFIX dashboard (Apps -> your app) -------------
-BASE_URL = "http://127.0.0.1:8090"
+BASE_URL = "https://ahanov.net"
 APP_NAME = "DemoApp"
 OWNER_ID = "YOUR_OWNER_ID"
 SECRET = "YOUR_APP_SECRET"
